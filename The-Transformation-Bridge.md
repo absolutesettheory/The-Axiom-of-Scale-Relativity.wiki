@@ -1,1 +1,0 @@
-cosmos.transform_state(value=5.0, scale_factor=1.5, direction="inside_to_outside")
